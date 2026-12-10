@@ -35,7 +35,7 @@ a{color:inherit}img{max-width:100%}
 /* nav */
 nav.top{position:fixed;inset:0 0 auto;z-index:30;display:flex;align-items:center;justify-content:space-between;padding:14px max(20px,4vw);transition:background .3s,backdrop-filter .3s}
 nav.top.solid{background:rgba(8,47,44,.82);backdrop-filter:blur(10px)}
-.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font:400 22px Anton;letter-spacing:.04em}.brand .goat{width:42px;height:46px}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font:400 22px Anton;letter-spacing:.04em}.brand .goat{width:42px;height:46px;object-fit:contain}
 nav.top ul{display:flex;gap:26px;list-style:none;margin:0;padding:0}nav.top ul a{color:#fff;text-decoration:none;font:600 14px Inter;opacity:.85}nav.top ul a:hover{opacity:1;color:var(--gold)}
 nav.top .btn{padding:10px 18px;min-height:42px;font-size:14px}
 @media(max-width:900px){nav.top ul{display:none}}
@@ -153,7 +153,7 @@ input:focus,select:focus,textarea:focus{border-color:var(--teal2);outline:none;b
 footer{background:var(--deep);color:rgba(255,255,255,.75);padding:44px 0 34px;font-size:14px}
 footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:center}footer a{color:#fff;text-decoration:none;margin-right:18px}footer a:hover{color:var(--gold)}
 #waFab{position:fixed;right:18px;bottom:18px;z-index:25;display:flex;align-items:center;gap:10px;background:var(--gold);color:var(--ink);border-radius:40px;padding:8px 18px 8px 8px;font:700 15px Inter;text-decoration:none;box-shadow:0 12px 30px rgba(0,0,0,.25);min-height:52px;transform:translateY(120px);transition:transform .4s}
-#waFab.on{transform:none}#waFab .goat{width:40px;height:44px;background:var(--teal);border-radius:50%;padding:3px}
+#waFab.on{transform:none}#waFab .goat{width:40px;height:44px;object-fit:contain;background:var(--teal);border-radius:50%;padding:3px}
 .cursorball{position:fixed;left:0;top:0;width:18px;height:18px;margin:-9px 0 0 -9px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#f3e46a,#cfc23a 60%,#a69a22);pointer-events:none;z-index:50;transition:transform .15s;mix-blend-mode:normal;opacity:0}
 @media(hover:hover){.cursorball{opacity:1}}
 
@@ -217,52 +217,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;
 </head>
 <body>
 <a href="#main" style="position:absolute;left:-999px">Skip to content</a>
-<nav class="top" id="nav"><a class="brand" href="#top" aria-label="GOAT Tennis Academy home"><svg class="goat" viewBox="0 0 260 300" aria-hidden="true">
-<defs>
-<linearGradient id="g0Horn" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d9cdb8"/><stop offset=".5" stop-color="#a8977a"/><stop offset="1" stop-color="#5e5242"/></linearGradient>
-<linearGradient id="g0Fur" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9eeed"/><stop offset=".5" stop-color="#b9c6c3"/><stop offset="1" stop-color="#6f8380"/></linearGradient>
-<linearGradient id="g0Side" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7d8f8c"/><stop offset=".5" stop-color="#e9eeed" stop-opacity="0"/><stop offset="1" stop-color="#7d8f8c"/></linearGradient>
-<linearGradient id="g0Lens" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3a4142"/><stop offset=".45" stop-color="#050707"/><stop offset="1" stop-color="#1b2425"/></linearGradient>
-<linearGradient id="g0Beard" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bfe3dc"/><stop offset=".5" stop-color="#5fb3a6"/><stop offset="1" stop-color="#1f6f66"/></linearGradient>
-<linearGradient id="g0Muz" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dfe6e4"/><stop offset="1" stop-color="#9aaaa7"/></linearGradient>
-<clipPath id="cLens0"><path d="M58 112h144q6 0 5 8l-4 16q-4 14-20 14h-30q-12 0-17-10l-6-10-6 10q-5 10-17 10H77q-16 0-20-14l-4-16q-1-8 5-8z"/></clipPath>
-</defs>
-<!-- horns -->
-<g class="g-horns" stroke="#1c1f1f" stroke-width="2.5" stroke-linejoin="round">
-<path d="M104 78C92 40 64 18 30 22c-14 2-22 12-20 26 10-12 26-14 40-8 18 8 30 26 38 48z" fill="url(#g0Horn)"/>
-<path d="M156 78c12-38 40-60 74-56 14 2 22 12 20 26-10-12-26-14-40-8-18 8-30 26-38 48z" fill="url(#g0Horn)"/>
-<g fill="none" stroke="#4a4034" stroke-width="2" stroke-linecap="round" opacity=".8"><path d="M28 34q6 8 4 18M42 28q6 9 4 20M57 30q5 10 2 21M71 38q4 10 1 21M84 50q3 9 0 18"/><path d="M232 34q-6 8-4 18M218 28q-6 9-4 20M203 30q-5 10-2 21M189 38q-4 10-1 21M176 50q-3 9 0 18"/></g>
-</g>
-<!-- ears -->
-<g class="earL"><path d="M70 104C46 96 22 100 6 114c20 10 46 10 66 2z" fill="url(#g0Fur)" stroke="#1c1f1f" stroke-width="2.5"/><path d="M18 112q22 4 46-2" stroke="#b98d86" stroke-width="5" stroke-linecap="round" opacity=".7"/></g>
-<g class="earR"><path d="M190 104c24-8 48-4 64 10-20 10-46 10-66 2z" fill="url(#g0Fur)" stroke="#1c1f1f" stroke-width="2.5"/><path d="M242 112q-22 4-46-2" stroke="#b98d86" stroke-width="5" stroke-linecap="round" opacity=".7"/></g>
-<!-- beard / cheek fur -->
-<!-- head -->
-<path d="M130 66c-36 0-62 22-66 56-3 22 4 40 14 56 10 16 20 34 28 52 6 12 14 18 24 18s18-6 24-18c8-18 18-36 28-52 10-16 17-34 14-56-4-34-30-56-66-56z" fill="url(#g0Fur)" stroke="#1c1f1f" stroke-width="3"/>
-<path d="M130 66c-36 0-62 22-66 56-3 22 4 40 14 56 10 16 20 34 28 52 6 12 14 18 24 18s18-6 24-18c8-18 18-36 28-52 10-16 17-34 14-56-4-34-30-56-66-56z" fill="url(#g0Side)" opacity=".55"/>
-<!-- fur strokes -->
-<g fill="none" stroke="#7f918e" stroke-width="1.8" stroke-linecap="round" opacity=".75"><path d="M100 78q8 8 10 20M118 72q4 10 4 22M142 72q-4 10-4 22M160 78q-8 8-10 20M86 150q8 10 10 24M174 150q-8 10-10 24M92 166l-6 10M168 166l6 10M80 138l-10 6M180 138l10 6"/></g>
-<!-- brow ridge (angry) -->
-<path d="M70 106q30-12 60 4 30-16 60-4" fill="none" stroke="#2b3132" stroke-width="5" stroke-linecap="round"/>
-<path d="M84 96l40 8M176 96l-40 8" stroke="#1c1f1f" stroke-width="6" stroke-linecap="round"/>
-<!-- headband -->
-<rect class="band" x="62" y="100" width="136" height="12" rx="5" fill="#2A9D8F" stroke="#1c1f1f" stroke-width="2.5"/>
-<path d="M66 104h128" stroke="#7fd6c9" stroke-width="2" opacity=".7"/>
-<!-- shades -->
-<g class="shades">
-<path d="M58 112h144q6 0 5 8l-4 16q-4 14-20 14h-30q-12 0-17-10l-6-10-6 10q-5 10-17 10H77q-16 0-20-14l-4-16q-1-8 5-8z" fill="url(#g0Lens)" stroke="#000" stroke-width="3"/>
-<g clip-path="url(#cLens0)"><rect class="glint" x="-60" y="100" width="18" height="70" fill="#fff" opacity=".45" transform="skewX(-24)"/><path d="M64 118h56" stroke="#5a6566" stroke-width="2" opacity=".6"/><path d="M140 118h56" stroke="#5a6566" stroke-width="2" opacity=".6"/></g>
-</g>
-<!-- beard -->
-<path class="beard" d="M86 196q-6 14 2 26l-8 10 14 2-4 16 14-4-2 20 14-8 4 24 10-16 10 16 4-24 14 8-2-20 14 4-4-16 14-2-8-10q8-12 2-26q-20 22-44 22t-44-22z" fill="url(#g0Beard)" stroke="#1c1f1f" stroke-width="2.5" stroke-linejoin="round"/>
-<g stroke="#165c54" stroke-width="1.6" stroke-linecap="round" opacity=".85" fill="none"><path d="M100 222l4 22M114 230l2 30M130 232v42M146 230l-2 30M160 222l-4 22"/></g>
-<!-- muzzle -->
-<path d="M110 186q20 10 40 0q4 18-4 30q-8 10-16 10t-16-10q-8-12-4-30z" fill="url(#g0Muz)" stroke="#1c1f1f" stroke-width="2.5"/>
-<path d="M118 190q12-6 24 0q0 10-12 13q-12-3-12-13z" fill="#1f2526"/>
-<path d="M122 193q3-2 5 1M133 194q2-3 5-1" stroke="#000" stroke-width="2.2" fill="none" stroke-linecap="round"/>
-<path class="smile" d="M119 213q11-1 23 0" stroke="#1c1f1f" stroke-width="2.6" fill="none" stroke-linecap="round"/>
-</svg>
-<span>G.O.A.T</span></a>
+<nav class="top" id="nav"><a class="brand" href="#top" aria-label="GOAT Tennis Academy home"><img class="goat" src="/mascot-160.webp" srcset="/mascot-160.webp 160w, /mascot-640.webp 640w, /mascot-1000.webp 1000w" sizes="48px" width="1046" height="1160" alt=""><span>G.O.A.T</span></a>
 <ul><li><a href="#programs">Batches</a></li><li><a href="#why">Why tennis</a></li><li><a href="#book">Book a court</a></li><li><a href="#hall">Hall of GOATs</a></li><li><a href="#approach">Coaching</a></li><li><a href="#faq">FAQ</a></li><li><a href="#visit">Visit</a></li></ul>
 <a class="btn gold" href="#book">Book now</a></nav>
 
@@ -273,52 +228,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;
 <p class="sub">Tennis coaching for kids, teens and adults in Sector 65, Gurugram. From your first serve to your first tournament draw.</p>
 <div class="ctas"><a class="btn gold" href="#book" data-tab="court">Book a court →</a><a class="btn" href="#book" data-tab="class">Schedule a class</a></div>
 </div>
-<div class="mascot"><svg class="goat" viewBox="0 0 260 300" aria-hidden="true">
-<defs>
-<linearGradient id="g1Horn" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d9cdb8"/><stop offset=".5" stop-color="#a8977a"/><stop offset="1" stop-color="#5e5242"/></linearGradient>
-<linearGradient id="g1Fur" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9eeed"/><stop offset=".5" stop-color="#b9c6c3"/><stop offset="1" stop-color="#6f8380"/></linearGradient>
-<linearGradient id="g1Side" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7d8f8c"/><stop offset=".5" stop-color="#e9eeed" stop-opacity="0"/><stop offset="1" stop-color="#7d8f8c"/></linearGradient>
-<linearGradient id="g1Lens" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3a4142"/><stop offset=".45" stop-color="#050707"/><stop offset="1" stop-color="#1b2425"/></linearGradient>
-<linearGradient id="g1Beard" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bfe3dc"/><stop offset=".5" stop-color="#5fb3a6"/><stop offset="1" stop-color="#1f6f66"/></linearGradient>
-<linearGradient id="g1Muz" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dfe6e4"/><stop offset="1" stop-color="#9aaaa7"/></linearGradient>
-<clipPath id="cLens1"><path d="M58 112h144q6 0 5 8l-4 16q-4 14-20 14h-30q-12 0-17-10l-6-10-6 10q-5 10-17 10H77q-16 0-20-14l-4-16q-1-8 5-8z"/></clipPath>
-</defs>
-<!-- horns -->
-<g class="g-horns" stroke="#1c1f1f" stroke-width="2.5" stroke-linejoin="round">
-<path d="M104 78C92 40 64 18 30 22c-14 2-22 12-20 26 10-12 26-14 40-8 18 8 30 26 38 48z" fill="url(#g1Horn)"/>
-<path d="M156 78c12-38 40-60 74-56 14 2 22 12 20 26-10-12-26-14-40-8-18 8-30 26-38 48z" fill="url(#g1Horn)"/>
-<g fill="none" stroke="#4a4034" stroke-width="2" stroke-linecap="round" opacity=".8"><path d="M28 34q6 8 4 18M42 28q6 9 4 20M57 30q5 10 2 21M71 38q4 10 1 21M84 50q3 9 0 18"/><path d="M232 34q-6 8-4 18M218 28q-6 9-4 20M203 30q-5 10-2 21M189 38q-4 10-1 21M176 50q-3 9 0 18"/></g>
-</g>
-<!-- ears -->
-<g class="earL"><path d="M70 104C46 96 22 100 6 114c20 10 46 10 66 2z" fill="url(#g1Fur)" stroke="#1c1f1f" stroke-width="2.5"/><path d="M18 112q22 4 46-2" stroke="#b98d86" stroke-width="5" stroke-linecap="round" opacity=".7"/></g>
-<g class="earR"><path d="M190 104c24-8 48-4 64 10-20 10-46 10-66 2z" fill="url(#g1Fur)" stroke="#1c1f1f" stroke-width="2.5"/><path d="M242 112q-22 4-46-2" stroke="#b98d86" stroke-width="5" stroke-linecap="round" opacity=".7"/></g>
-<!-- beard / cheek fur -->
-<!-- head -->
-<path d="M130 66c-36 0-62 22-66 56-3 22 4 40 14 56 10 16 20 34 28 52 6 12 14 18 24 18s18-6 24-18c8-18 18-36 28-52 10-16 17-34 14-56-4-34-30-56-66-56z" fill="url(#g1Fur)" stroke="#1c1f1f" stroke-width="3"/>
-<path d="M130 66c-36 0-62 22-66 56-3 22 4 40 14 56 10 16 20 34 28 52 6 12 14 18 24 18s18-6 24-18c8-18 18-36 28-52 10-16 17-34 14-56-4-34-30-56-66-56z" fill="url(#g1Side)" opacity=".55"/>
-<!-- fur strokes -->
-<g fill="none" stroke="#7f918e" stroke-width="1.8" stroke-linecap="round" opacity=".75"><path d="M100 78q8 8 10 20M118 72q4 10 4 22M142 72q-4 10-4 22M160 78q-8 8-10 20M86 150q8 10 10 24M174 150q-8 10-10 24M92 166l-6 10M168 166l6 10M80 138l-10 6M180 138l10 6"/></g>
-<!-- brow ridge (angry) -->
-<path d="M70 106q30-12 60 4 30-16 60-4" fill="none" stroke="#2b3132" stroke-width="5" stroke-linecap="round"/>
-<path d="M84 96l40 8M176 96l-40 8" stroke="#1c1f1f" stroke-width="6" stroke-linecap="round"/>
-<!-- headband -->
-<rect class="band" x="62" y="100" width="136" height="12" rx="5" fill="#2A9D8F" stroke="#1c1f1f" stroke-width="2.5"/>
-<path d="M66 104h128" stroke="#7fd6c9" stroke-width="2" opacity=".7"/>
-<!-- shades -->
-<g class="shades">
-<path d="M58 112h144q6 0 5 8l-4 16q-4 14-20 14h-30q-12 0-17-10l-6-10-6 10q-5 10-17 10H77q-16 0-20-14l-4-16q-1-8 5-8z" fill="url(#g1Lens)" stroke="#000" stroke-width="3"/>
-<g clip-path="url(#cLens1)"><rect class="glint" x="-60" y="100" width="18" height="70" fill="#fff" opacity=".45" transform="skewX(-24)"/><path d="M64 118h56" stroke="#5a6566" stroke-width="2" opacity=".6"/><path d="M140 118h56" stroke="#5a6566" stroke-width="2" opacity=".6"/></g>
-</g>
-<!-- beard -->
-<path class="beard" d="M86 196q-6 14 2 26l-8 10 14 2-4 16 14-4-2 20 14-8 4 24 10-16 10 16 4-24 14 8-2-20 14 4-4-16 14-2-8-10q8-12 2-26q-20 22-44 22t-44-22z" fill="url(#g1Beard)" stroke="#1c1f1f" stroke-width="2.5" stroke-linejoin="round"/>
-<g stroke="#165c54" stroke-width="1.6" stroke-linecap="round" opacity=".85" fill="none"><path d="M100 222l4 22M114 230l2 30M130 232v42M146 230l-2 30M160 222l-4 22"/></g>
-<!-- muzzle -->
-<path d="M110 186q20 10 40 0q4 18-4 30q-8 10-16 10t-16-10q-8-12-4-30z" fill="url(#g1Muz)" stroke="#1c1f1f" stroke-width="2.5"/>
-<path d="M118 190q12-6 24 0q0 10-12 13q-12-3-12-13z" fill="#1f2526"/>
-<path d="M122 193q3-2 5 1M133 194q2-3 5-1" stroke="#000" stroke-width="2.2" fill="none" stroke-linecap="round"/>
-<path class="smile" d="M119 213q11-1 23 0" stroke="#1c1f1f" stroke-width="2.6" fill="none" stroke-linecap="round"/>
-</svg>
-</div>
+<div class="mascot"><img class="goat" src="/mascot-640.webp" srcset="/mascot-160.webp 160w, /mascot-640.webp 640w, /mascot-1000.webp 1000w" sizes="(max-width:860px) 80vw, 520px" width="1046" height="1160" alt="GOAT Tennis Academy mascot: a goat in sunglasses" fetchpriority="high"></div>
 </div>
 <div class="scrollcue">SCROLL<i></i></div></header>
 
@@ -445,52 +355,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;
 <button class="btn gold wide" type="button" id="bSend">Send request on WhatsApp</button>
 <p class="small">Requests aren't confirmed until we reply. Fees and availability shared on WhatsApp.</p>
 </div>
-<div class="sent" id="sent" hidden><svg class="goat" viewBox="0 0 260 300" aria-hidden="true">
-<defs>
-<linearGradient id="g2Horn" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d9cdb8"/><stop offset=".5" stop-color="#a8977a"/><stop offset="1" stop-color="#5e5242"/></linearGradient>
-<linearGradient id="g2Fur" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9eeed"/><stop offset=".5" stop-color="#b9c6c3"/><stop offset="1" stop-color="#6f8380"/></linearGradient>
-<linearGradient id="g2Side" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7d8f8c"/><stop offset=".5" stop-color="#e9eeed" stop-opacity="0"/><stop offset="1" stop-color="#7d8f8c"/></linearGradient>
-<linearGradient id="g2Lens" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3a4142"/><stop offset=".45" stop-color="#050707"/><stop offset="1" stop-color="#1b2425"/></linearGradient>
-<linearGradient id="g2Beard" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bfe3dc"/><stop offset=".5" stop-color="#5fb3a6"/><stop offset="1" stop-color="#1f6f66"/></linearGradient>
-<linearGradient id="g2Muz" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dfe6e4"/><stop offset="1" stop-color="#9aaaa7"/></linearGradient>
-<clipPath id="cLens2"><path d="M58 112h144q6 0 5 8l-4 16q-4 14-20 14h-30q-12 0-17-10l-6-10-6 10q-5 10-17 10H77q-16 0-20-14l-4-16q-1-8 5-8z"/></clipPath>
-</defs>
-<!-- horns -->
-<g class="g-horns" stroke="#1c1f1f" stroke-width="2.5" stroke-linejoin="round">
-<path d="M104 78C92 40 64 18 30 22c-14 2-22 12-20 26 10-12 26-14 40-8 18 8 30 26 38 48z" fill="url(#g2Horn)"/>
-<path d="M156 78c12-38 40-60 74-56 14 2 22 12 20 26-10-12-26-14-40-8-18 8-30 26-38 48z" fill="url(#g2Horn)"/>
-<g fill="none" stroke="#4a4034" stroke-width="2" stroke-linecap="round" opacity=".8"><path d="M28 34q6 8 4 18M42 28q6 9 4 20M57 30q5 10 2 21M71 38q4 10 1 21M84 50q3 9 0 18"/><path d="M232 34q-6 8-4 18M218 28q-6 9-4 20M203 30q-5 10-2 21M189 38q-4 10-1 21M176 50q-3 9 0 18"/></g>
-</g>
-<!-- ears -->
-<g class="earL"><path d="M70 104C46 96 22 100 6 114c20 10 46 10 66 2z" fill="url(#g2Fur)" stroke="#1c1f1f" stroke-width="2.5"/><path d="M18 112q22 4 46-2" stroke="#b98d86" stroke-width="5" stroke-linecap="round" opacity=".7"/></g>
-<g class="earR"><path d="M190 104c24-8 48-4 64 10-20 10-46 10-66 2z" fill="url(#g2Fur)" stroke="#1c1f1f" stroke-width="2.5"/><path d="M242 112q-22 4-46-2" stroke="#b98d86" stroke-width="5" stroke-linecap="round" opacity=".7"/></g>
-<!-- beard / cheek fur -->
-<!-- head -->
-<path d="M130 66c-36 0-62 22-66 56-3 22 4 40 14 56 10 16 20 34 28 52 6 12 14 18 24 18s18-6 24-18c8-18 18-36 28-52 10-16 17-34 14-56-4-34-30-56-66-56z" fill="url(#g2Fur)" stroke="#1c1f1f" stroke-width="3"/>
-<path d="M130 66c-36 0-62 22-66 56-3 22 4 40 14 56 10 16 20 34 28 52 6 12 14 18 24 18s18-6 24-18c8-18 18-36 28-52 10-16 17-34 14-56-4-34-30-56-66-56z" fill="url(#g2Side)" opacity=".55"/>
-<!-- fur strokes -->
-<g fill="none" stroke="#7f918e" stroke-width="1.8" stroke-linecap="round" opacity=".75"><path d="M100 78q8 8 10 20M118 72q4 10 4 22M142 72q-4 10-4 22M160 78q-8 8-10 20M86 150q8 10 10 24M174 150q-8 10-10 24M92 166l-6 10M168 166l6 10M80 138l-10 6M180 138l10 6"/></g>
-<!-- brow ridge (angry) -->
-<path d="M70 106q30-12 60 4 30-16 60-4" fill="none" stroke="#2b3132" stroke-width="5" stroke-linecap="round"/>
-<path d="M84 96l40 8M176 96l-40 8" stroke="#1c1f1f" stroke-width="6" stroke-linecap="round"/>
-<!-- headband -->
-<rect class="band" x="62" y="100" width="136" height="12" rx="5" fill="#2A9D8F" stroke="#1c1f1f" stroke-width="2.5"/>
-<path d="M66 104h128" stroke="#7fd6c9" stroke-width="2" opacity=".7"/>
-<!-- shades -->
-<g class="shades">
-<path d="M58 112h144q6 0 5 8l-4 16q-4 14-20 14h-30q-12 0-17-10l-6-10-6 10q-5 10-17 10H77q-16 0-20-14l-4-16q-1-8 5-8z" fill="url(#g2Lens)" stroke="#000" stroke-width="3"/>
-<g clip-path="url(#cLens2)"><rect class="glint" x="-60" y="100" width="18" height="70" fill="#fff" opacity=".45" transform="skewX(-24)"/><path d="M64 118h56" stroke="#5a6566" stroke-width="2" opacity=".6"/><path d="M140 118h56" stroke="#5a6566" stroke-width="2" opacity=".6"/></g>
-</g>
-<!-- beard -->
-<path class="beard" d="M86 196q-6 14 2 26l-8 10 14 2-4 16 14-4-2 20 14-8 4 24 10-16 10 16 4-24 14 8-2-20 14 4-4-16 14-2-8-10q8-12 2-26q-20 22-44 22t-44-22z" fill="url(#g2Beard)" stroke="#1c1f1f" stroke-width="2.5" stroke-linejoin="round"/>
-<g stroke="#165c54" stroke-width="1.6" stroke-linecap="round" opacity=".85" fill="none"><path d="M100 222l4 22M114 230l2 30M130 232v42M146 230l-2 30M160 222l-4 22"/></g>
-<!-- muzzle -->
-<path d="M110 186q20 10 40 0q4 18-4 30q-8 10-16 10t-16-10q-8-12-4-30z" fill="url(#g2Muz)" stroke="#1c1f1f" stroke-width="2.5"/>
-<path d="M118 190q12-6 24 0q0 10-12 13q-12-3-12-13z" fill="#1f2526"/>
-<path d="M122 193q3-2 5 1M133 194q2-3 5-1" stroke="#000" stroke-width="2.2" fill="none" stroke-linecap="round"/>
-<path class="smile" d="M119 213q11-1 23 0" stroke="#1c1f1f" stroke-width="2.6" fill="none" stroke-linecap="round"/>
-</svg>
-<h3>Request sent!</h3><p>WhatsApp should have opened with your request. Hit send and we'll confirm your slot.</p><a href="#" id="bAgain" class="btn">Open WhatsApp again</a></div>
+<div class="sent" id="sent" hidden><img class="goat" src="/mascot-160.webp" srcset="/mascot-160.webp 160w, /mascot-640.webp 640w, /mascot-1000.webp 1000w" sizes="150px" width="1046" height="1160" alt="" loading="lazy"><h3>Request sent!</h3><p>WhatsApp should have opened with your request. Hit send and we'll confirm your slot.</p><a href="#" id="bAgain" class="btn">Open WhatsApp again</a></div>
 </div>
 </div></div></div></section>
 
@@ -509,52 +374,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;
 
 <footer><div class="wrap"><div><b style="color:#fff;font:400 20px Anton;letter-spacing:.04em">G.O.A.T TENNIS ACADEMY</b><br>Serve, Rally, Conquer. © 2026 GOAT Tennis Academy, Gurugram.</div>
 <div><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="https://www.facebook.com/goattennisacademy" target="_blank" rel="noopener">Facebook</a></div></div></footer>
-<a id="waFab" href="https://wa.me/919991714791?text=Hi%20GOAT%20Tennis%20Academy!%20I%27d%20like%20to%20know%20about%20batches." target="_blank" rel="noopener" aria-label="WhatsApp GOAT Tennis Academy"><svg class="goat" viewBox="0 0 260 300" aria-hidden="true">
-<defs>
-<linearGradient id="g3Horn" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d9cdb8"/><stop offset=".5" stop-color="#a8977a"/><stop offset="1" stop-color="#5e5242"/></linearGradient>
-<linearGradient id="g3Fur" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9eeed"/><stop offset=".5" stop-color="#b9c6c3"/><stop offset="1" stop-color="#6f8380"/></linearGradient>
-<linearGradient id="g3Side" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7d8f8c"/><stop offset=".5" stop-color="#e9eeed" stop-opacity="0"/><stop offset="1" stop-color="#7d8f8c"/></linearGradient>
-<linearGradient id="g3Lens" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3a4142"/><stop offset=".45" stop-color="#050707"/><stop offset="1" stop-color="#1b2425"/></linearGradient>
-<linearGradient id="g3Beard" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bfe3dc"/><stop offset=".5" stop-color="#5fb3a6"/><stop offset="1" stop-color="#1f6f66"/></linearGradient>
-<linearGradient id="g3Muz" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dfe6e4"/><stop offset="1" stop-color="#9aaaa7"/></linearGradient>
-<clipPath id="cLens3"><path d="M58 112h144q6 0 5 8l-4 16q-4 14-20 14h-30q-12 0-17-10l-6-10-6 10q-5 10-17 10H77q-16 0-20-14l-4-16q-1-8 5-8z"/></clipPath>
-</defs>
-<!-- horns -->
-<g class="g-horns" stroke="#1c1f1f" stroke-width="2.5" stroke-linejoin="round">
-<path d="M104 78C92 40 64 18 30 22c-14 2-22 12-20 26 10-12 26-14 40-8 18 8 30 26 38 48z" fill="url(#g3Horn)"/>
-<path d="M156 78c12-38 40-60 74-56 14 2 22 12 20 26-10-12-26-14-40-8-18 8-30 26-38 48z" fill="url(#g3Horn)"/>
-<g fill="none" stroke="#4a4034" stroke-width="2" stroke-linecap="round" opacity=".8"><path d="M28 34q6 8 4 18M42 28q6 9 4 20M57 30q5 10 2 21M71 38q4 10 1 21M84 50q3 9 0 18"/><path d="M232 34q-6 8-4 18M218 28q-6 9-4 20M203 30q-5 10-2 21M189 38q-4 10-1 21M176 50q-3 9 0 18"/></g>
-</g>
-<!-- ears -->
-<g class="earL"><path d="M70 104C46 96 22 100 6 114c20 10 46 10 66 2z" fill="url(#g3Fur)" stroke="#1c1f1f" stroke-width="2.5"/><path d="M18 112q22 4 46-2" stroke="#b98d86" stroke-width="5" stroke-linecap="round" opacity=".7"/></g>
-<g class="earR"><path d="M190 104c24-8 48-4 64 10-20 10-46 10-66 2z" fill="url(#g3Fur)" stroke="#1c1f1f" stroke-width="2.5"/><path d="M242 112q-22 4-46-2" stroke="#b98d86" stroke-width="5" stroke-linecap="round" opacity=".7"/></g>
-<!-- beard / cheek fur -->
-<!-- head -->
-<path d="M130 66c-36 0-62 22-66 56-3 22 4 40 14 56 10 16 20 34 28 52 6 12 14 18 24 18s18-6 24-18c8-18 18-36 28-52 10-16 17-34 14-56-4-34-30-56-66-56z" fill="url(#g3Fur)" stroke="#1c1f1f" stroke-width="3"/>
-<path d="M130 66c-36 0-62 22-66 56-3 22 4 40 14 56 10 16 20 34 28 52 6 12 14 18 24 18s18-6 24-18c8-18 18-36 28-52 10-16 17-34 14-56-4-34-30-56-66-56z" fill="url(#g3Side)" opacity=".55"/>
-<!-- fur strokes -->
-<g fill="none" stroke="#7f918e" stroke-width="1.8" stroke-linecap="round" opacity=".75"><path d="M100 78q8 8 10 20M118 72q4 10 4 22M142 72q-4 10-4 22M160 78q-8 8-10 20M86 150q8 10 10 24M174 150q-8 10-10 24M92 166l-6 10M168 166l6 10M80 138l-10 6M180 138l10 6"/></g>
-<!-- brow ridge (angry) -->
-<path d="M70 106q30-12 60 4 30-16 60-4" fill="none" stroke="#2b3132" stroke-width="5" stroke-linecap="round"/>
-<path d="M84 96l40 8M176 96l-40 8" stroke="#1c1f1f" stroke-width="6" stroke-linecap="round"/>
-<!-- headband -->
-<rect class="band" x="62" y="100" width="136" height="12" rx="5" fill="#2A9D8F" stroke="#1c1f1f" stroke-width="2.5"/>
-<path d="M66 104h128" stroke="#7fd6c9" stroke-width="2" opacity=".7"/>
-<!-- shades -->
-<g class="shades">
-<path d="M58 112h144q6 0 5 8l-4 16q-4 14-20 14h-30q-12 0-17-10l-6-10-6 10q-5 10-17 10H77q-16 0-20-14l-4-16q-1-8 5-8z" fill="url(#g3Lens)" stroke="#000" stroke-width="3"/>
-<g clip-path="url(#cLens3)"><rect class="glint" x="-60" y="100" width="18" height="70" fill="#fff" opacity=".45" transform="skewX(-24)"/><path d="M64 118h56" stroke="#5a6566" stroke-width="2" opacity=".6"/><path d="M140 118h56" stroke="#5a6566" stroke-width="2" opacity=".6"/></g>
-</g>
-<!-- beard -->
-<path class="beard" d="M86 196q-6 14 2 26l-8 10 14 2-4 16 14-4-2 20 14-8 4 24 10-16 10 16 4-24 14 8-2-20 14 4-4-16 14-2-8-10q8-12 2-26q-20 22-44 22t-44-22z" fill="url(#g3Beard)" stroke="#1c1f1f" stroke-width="2.5" stroke-linejoin="round"/>
-<g stroke="#165c54" stroke-width="1.6" stroke-linecap="round" opacity=".85" fill="none"><path d="M100 222l4 22M114 230l2 30M130 232v42M146 230l-2 30M160 222l-4 22"/></g>
-<!-- muzzle -->
-<path d="M110 186q20 10 40 0q4 18-4 30q-8 10-16 10t-16-10q-8-12-4-30z" fill="url(#g3Muz)" stroke="#1c1f1f" stroke-width="2.5"/>
-<path d="M118 190q12-6 24 0q0 10-12 13q-12-3-12-13z" fill="#1f2526"/>
-<path d="M122 193q3-2 5 1M133 194q2-3 5-1" stroke="#000" stroke-width="2.2" fill="none" stroke-linecap="round"/>
-<path class="smile" d="M119 213q11-1 23 0" stroke="#1c1f1f" stroke-width="2.6" fill="none" stroke-linecap="round"/>
-</svg>
-WhatsApp us</a>
+<a id="waFab" href="https://wa.me/919991714791?text=Hi%20GOAT%20Tennis%20Academy!%20I%27d%20like%20to%20know%20about%20batches." target="_blank" rel="noopener" aria-label="WhatsApp GOAT Tennis Academy"><img class="goat" src="/mascot-160.webp" srcset="/mascot-160.webp 160w, /mascot-640.webp 640w, /mascot-1000.webp 1000w" sizes="48px" width="1046" height="1160" alt="" loading="lazy">WhatsApp us</a>
 <div class="cursorball" id="cb" aria-hidden="true"></div>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
