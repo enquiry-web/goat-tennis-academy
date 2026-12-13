@@ -22,7 +22,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&family=Permanent+Marker&display=swap" rel="stylesheet">
 <style>
 :root{--teal:#0F5C57;--teal2:#2A9D8F;--deep:#082F2C;--white:#F7F7F2;--ink:#0B0D0D;--gold:#D4A73C;--mute:#5d6b69;--line:rgba(11,13,13,.12)}
-*{box-sizing:border-box}html{scroll-behavior:smooth;overflow-x:clip}body{margin:0;background:var(--white);color:var(--ink);font:400 16px/1.6 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+*{box-sizing:border-box}html{scroll-behavior:smooth;overflow-x:clip}body{margin:0;background:var(--white);color:var(--ink);font:400 16px/1.6 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
 h1,h2,h3{font-family:Anton,Impact,sans-serif;font-weight:400;letter-spacing:.01em;line-height:.95;margin:0;text-transform:uppercase}
 a{color:inherit}img{max-width:100%}
 .wrap{width:min(1180px,100% - 40px);margin:auto}
@@ -82,7 +82,7 @@ section.band{padding:clamp(70px,10vw,130px) 0}
 @media(max-width:1000px){.progs{grid-template-columns:1fr 1fr}}@media(max-width:560px){.progs{grid-template-columns:1fr}.prog{min-height:auto}}
 /* pathway */
 .path{background:var(--deep);color:#fff;position:relative}
-.path .pin{height:340vh;position:relative}
+.path .pin{position:relative}
 .path .stick{position:sticky;top:0;height:100svh;overflow:hidden;display:flex;flex-direction:column;justify-content:center}
 .path .head{width:min(1180px,100% - 40px);margin:0 auto 30px}.path h2{font-size:clamp(44px,7vw,96px)}.path h2 .g{color:var(--gold)}
 .track{position:relative;display:flex;gap:28px;padding:0 max(20px,calc((100vw - 1180px)/2));will-change:transform}
@@ -386,10 +386,15 @@ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.targ
 if(!RM)$$('[data-tilt]').forEach(c=>{c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform=`rotateY(${x*14}deg) rotateX(${-y*14}deg) translateZ(10px)`});c.addEventListener('pointerleave',()=>c.style.transform='')});
 /* cursor ball */
 {const cb=$('#cb');let x=0,y=0,tx=0,ty=0;addEventListener('pointermove',e=>{tx=e.clientX;ty=e.clientY});(function f(){x+=(tx-x)*.18;y+=(ty-y)*.18;cb.style.transform=`translate(${x}px,${y}px)`;requestAnimationFrame(f)})();document.addEventListener('pointerover',e=>{cb.style.width=cb.style.height=e.target.closest('a,button')?'34px':'18px'})}
-/* pathway horizontal scroll */
-{const pin=$('#pathway .pin'),tr=$('#track'),fill=$('#fill'),tb=$('#tb');
-const upd=()=>{const r=pin.getBoundingClientRect(),tot=pin.offsetHeight-innerHeight,p=Math.min(1,Math.max(0,-r.top/tot));const max=tr.scrollWidth-innerWidth;tr.style.transform=`translateX(${-p*Math.max(0,max)}px)`;fill.style.width=(p*100)+'%';tb.style.left=(p*100)+'%';tb.style.transform=`rotate(${p*1080}deg)`};
-if(innerWidth>700&&!RM){addEventListener('scroll',upd,{passive:true});upd()}else{pin.style.height='auto';$('#pathway .stick').style.position='relative';$('#pathway .stick').style.height='auto';$('#pathway .stick').style.padding='80px 0';tr.style.overflowX='auto';tr.style.scrollSnapType='x mandatory'}}
+/* pathway horizontal scroll: pin only as long as there is sideways distance to travel */
+{const pin=$('#pathway .pin'),st=$('#pathway .stick'),tr=$('#track'),fill=$('#fill'),tb=$('#tb');let max=0,on=false;
+const upd=()=>{if(!on)return;const r=pin.getBoundingClientRect(),tot=pin.offsetHeight-innerHeight,p=tot>0?Math.min(1,Math.max(0,-r.top/tot)):1;tr.style.transform=`translateX(${-p*max}px)`;fill.style.width=(p*100)+'%';tb.style.left=(p*100)+'%';tb.style.transform=`rotate(${p*1080}deg)`};
+const flat=()=>{on=false;pin.style.height='auto';st.style.position='relative';st.style.height='auto';st.style.padding='80px 0';tr.style.transform='none';fill.style.width='100%';tb.style.left='100%'};
+const size=()=>{tr.style.transform='none';max=Math.max(0,tr.scrollWidth-innerWidth);
+ if(RM||innerWidth<=700){flat();tr.style.overflowX='auto';tr.style.scrollSnapType='x mandatory';return}
+ if(max<60||st.scrollHeight>innerHeight){flat();return}
+ on=true;pin.style.height=(innerHeight+max*1.1)+'px';st.style.position='';st.style.height='';st.style.padding='';upd()};
+addEventListener('scroll',upd,{passive:true});addEventListener('resize',size);size();addEventListener('load',size)}
 /* why tabs */
 $$('.tabs button').forEach(b=>b.onclick=()=>{$$('.tabs button').forEach(x=>x.setAttribute('aria-selected',x===b));$$('.wp').forEach(p=>{p.classList.toggle('on',p.dataset.w===b.dataset.w);if(p.dataset.w===b.dataset.w){p.querySelectorAll('.perk,.vcol p').forEach(e=>{e.style.animation='none';e.offsetWidth;e.style.animation=''})}})});
 /* counters */
