@@ -38,6 +38,7 @@ nav.top.solid{background:rgba(8,47,44,.82);backdrop-filter:blur(10px)}
 .brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font:400 22px Anton;letter-spacing:.04em}.brand .goat{width:42px;height:46px;object-fit:contain}
 nav.top ul{display:flex;gap:26px;list-style:none;margin:0;padding:0}nav.top ul a{color:#fff;text-decoration:none;font:600 14px Inter;opacity:.85}nav.top ul a:hover{opacity:1;color:var(--gold)}
 nav.top .btn{padding:10px 18px;min-height:42px;font-size:14px}
+.navr{display:flex;align-items:center;gap:18px}.plog{color:#fff;font:700 14px Inter;text-decoration:none;border-bottom:2px solid var(--gold);padding:8px 0}.plog:hover{color:var(--gold)}@media(max-width:480px){.navr{gap:12px}.plog{font-size:13px}}
 @media(max-width:900px){nav.top ul{display:none}}
 /* hero */
 .hero{position:relative;min-height:100svh;background:radial-gradient(120% 90% at 70% 30%,#14736c 0%,var(--teal) 40%,var(--deep) 100%);color:#fff;overflow:hidden;display:flex;align-items:center}
@@ -69,6 +70,26 @@ section.band{padding:clamp(70px,10vw,130px) 0}
 .sh{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:44px}
 .sh h2{font-size:clamp(44px,7vw,96px)}.sh h2 .o{-webkit-text-stroke:2px var(--ink);color:transparent}.sh p{max-width:420px;color:var(--mute);margin:0}
 [data-r]{opacity:0;transform:translateY(40px);transition:opacity .8s,transform .8s cubic-bezier(.2,.8,.2,1)}[data-r].in{opacity:1;transform:none}
+/* assessment */
+.asm{background:radial-gradient(90% 70% at 30% 20%,#0d4f4a 0%,var(--deep) 60%,#051f1d 100%);color:#fff;padding:clamp(64px,8vw,110px) 0;overflow:hidden}
+.asm .sh p{color:#d5e4e0}.asm .kick{color:var(--gold)}
+.stage{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(270px,1fr);border-radius:28px;overflow:hidden;background:#06262400;border:1px solid rgba(255,255,255,.16)}
+.stage .view{position:relative;min-height:520px;background:linear-gradient(180deg,#0b3b37,#072b28)}
+#asmcv{position:absolute;inset:0;width:100%;height:100%;display:block}
+.board{background:rgba(5,31,29,.85);padding:30px 28px;display:flex;flex-direction:column;gap:18px}
+.board .st{font:400 32px/1.05 Anton;text-transform:uppercase;min-height:68px}.board .cnt{color:#d5e4e0;font-weight:600;margin:0}
+.board .big{font:400 76px/.9 Anton;color:var(--gold)}.board .big small{font:600 16px Inter;color:#fff;margin-left:10px}
+.zr{display:grid;grid-template-columns:74px 1fr 48px;align-items:center;gap:12px;font-weight:700;margin-bottom:10px}.zr i{height:12px;border-radius:6px;background:rgba(255,255,255,.14);overflow:hidden}.zr em{display:block;height:100%;width:0;background:#D6E645;transition:width .45s cubic-bezier(.2,.8,.2,1)}.zr.t em{background:var(--gold)}.zr.m em{background:#F2A092}.zr b{text-align:right;font-variant-numeric:tabular-nums}.zr small{color:var(--gold);font-weight:700}
+.board .foot{margin-top:auto;display:flex;justify-content:space-between;align-items:center;color:#b9cec9;font-size:14px;gap:12px}.view button{position:absolute;left:18px;bottom:18px;background:rgba(5,31,29,.75)!important;background:none;border:1.5px solid rgba(255,255,255,.5);color:#fff;border-radius:22px;padding:9px 18px;font:700 14px Inter;cursor:pointer;min-height:42px}
+.cards3{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px;margin-top:64px;perspective:1500px}
+.c3{margin:0;transform-style:preserve-3d}.c3 .fr{border-radius:26px;border:7px solid #0B0D0D;background:#F7F7F2;overflow:hidden;aspect-ratio:39/64;box-shadow:0 34px 60px rgba(0,0,0,.45);transform:rotateY(var(--ry)) rotateX(8deg) translateY(var(--ty,0));transition:transform .7s cubic-bezier(.2,.8,.2,1)}
+.c3 .fr img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}.c3:last-child img{object-fit:contain;background:#fff}.c3:hover .fr{transform:rotateY(0) rotateX(0) translateY(-8px) scale(1.03)}
+.c3 figcaption{padding:26px 4px 0;color:#d5e4e0}.c3 h3{font-size:25px;color:#fff;margin-bottom:8px}
+.c3.fl .fr{animation:fl 7s ease-in-out infinite alternate}.c3:nth-child(2).fl .fr{animation-delay:-2s}.c3:nth-child(3).fl .fr{animation-delay:-4s}.c3:nth-child(4).fl .fr{animation-delay:-5.5s}.c3.fl:hover .fr{animation:none}
+@keyframes fl{from{transform:rotateY(var(--ry)) rotateX(8deg) translateY(6px)}to{transform:rotateY(calc(var(--ry)*-.35)) rotateX(3deg) translateY(-10px)}}
+.asm .ctas{margin-top:46px}
+@media(max-width:900px){.stage{grid-template-columns:1fr}.stage .view{min-height:0;height:min(105vw,470px)}.board{padding:22px 20px;gap:14px}.board .st{min-height:0;font-size:26px}.board .big{font-size:56px}
+.cards3{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:20px;margin:44px -20px 0;padding:14px 20px 20px}.c3{flex:0 0 min(72vw,280px);scroll-snap-align:center}}
 /* programs */
 .progs{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;perspective:1200px}
 .prog{position:relative;border-radius:26px;padding:28px 24px 24px;min-height:380px;display:flex;flex-direction:column;color:#fff;overflow:hidden;transform-style:preserve-3d;transition:transform .2s;background:var(--teal)}
@@ -227,8 +248,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;
 <body>
 <a href="#main" style="position:absolute;left:-999px">Skip to content</a>
 <nav class="top" id="nav"><a class="brand" href="#top" aria-label="GOAT Tennis Academy home"><img class="goat" src="/mascot-160.webp" srcset="/mascot-160.webp 160w, /mascot-640.webp 640w, /mascot-1000.webp 1000w" sizes="48px" width="1046" height="1160" alt=""><span>G.O.A.T</span></a>
-<ul><li><a href="#programs">Batches</a></li><li><a href="#why">Why tennis</a></li><li><a href="#book">Book a court</a></li><li><a href="#hall">Hall of GOATs</a></li><li><a href="#approach">Coaching</a></li><li><a href="#faq">FAQ</a></li><li><a href="#visit">Visit</a></li></ul>
-<a class="btn gold" href="#book">Book now</a></nav>
+<ul><li><a href="#assessment">Assessment</a></li><li><a href="#programs">Batches</a></li><li><a href="#why">Why tennis</a></li><li><a href="#book">Book a court</a></li><li><a href="#hall">Hall of GOATs</a></li><li><a href="#approach">Coaching</a></li><li><a href="#faq">FAQ</a></li><li><a href="#visit">Visit</a></li></ul>
+<span class="navr"><a class="plog" href="/players/">Player login</a><a class="btn gold" href="#book">Book now</a></span></nav>
 
 <header class="hero" id="top"><canvas id="court" aria-hidden="true"></canvas>
 <div class="wrap"><div>
@@ -240,6 +261,14 @@ footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;
 <div class="mascot"><img class="goat" src="/mascot-640.webp" srcset="/mascot-160.webp 160w, /mascot-640.webp 640w, /mascot-1000.webp 1000w" sizes="(max-width:860px) 80vw, 520px" width="1046" height="1160" alt="GOAT Tennis Academy mascot: a goat in sunglasses" fetchpriority="high"></div>
 </div>
 <div class="scrollcue">SCROLL<i></i></div></header>
+
+<section class="asm" id="assessment" aria-labelledby="asmh"><div class="wrap">
+<div class="sh"><div><p class="kick">GOAT assessment</p><h2 id="asmh">See where every<br>ball <span class="g" style="color:var(--gold)">lands.</span></h2></div><p>Our coaches mark each ball on the court map and rate 33 strokes, fitness and the mental game. You see the results on your phone.</p></div>
+<div class="stage"><div class="view"><canvas id="asmcv" role="img" aria-label="Animated 3D tennis court. Ten balls land in areas A, B, C and D, then bars show the share in each area."></canvas><button type="button" id="asmP">Pause</button></div>
+<div class="board"><div class="st" id="asmS">Forehand crosscourt</div><p class="cnt" id="asmC">10 balls</p><div class="big"><span id="asmN">8</span><small id="asmO">of 10 in</small></div><div id="asmZ"></div><div class="foot"><span>Sample player</span></div></div></div>
+<div class="cards3"><figure class="c3" style="--ry:16deg"><div class="fr"><img src="/assess-strokes.webp" width="640" height="1149" loading="lazy" decoding="async" alt="Sample stroke ratings: forehand strokes scored out of 10"></div><figcaption><h3>Stroke ratings</h3>Every stroke gets a score out of 10, and shows what went up or down.</figcaption></figure><figure class="c3" style="--ry:7deg"><div class="fr"><img src="/assess-map.webp" width="640" height="1149" loading="lazy" decoding="async" alt="Sample hitting map showing where 30 forehand balls landed"></div><figcaption><h3>Hitting maps</h3>The share of balls in each part of the court, stroke by stroke.</figcaption></figure><figure class="c3" style="--ry:-7deg"><div class="fr"><img src="/assess-score.webp" width="640" height="1149" loading="lazy" decoding="async" alt="Sample game, fitness and mental scores"></div><figcaption><h3>One GOAT score</h3>Game, fitness and mental together, with progress over time.</figcaption></figure><figure class="c3" style="--ry:-16deg"><div class="fr"><img src="/assess-report.webp" width="640" height="1149" loading="lazy" decoding="async" alt="First page of a sample performance report"></div><figcaption><h3>Report to keep</h3>Parents can download a PDF for their own child.</figcaption></figure></div>
+<div class="ctas"><a class="btn gold" href="#book" data-tab="trial">Book a free trial</a><a class="btn" href="/players/">Player login</a></div>
+</div></section>
 
 <div class="ticker" aria-hidden="true"><div><span>Serve <b>✦</b> Rally <b>✦</b> Conquer <b>✦</b> GOAT style <b>✦</b> ITF &amp; AITA players <b>✦</b> 50+ players every month <b>✦</b></span><span>Serve <b>✦</b> Rally <b>✦</b> Conquer <b>✦</b> GOAT style <b>✦</b> ITF &amp; AITA players <b>✦</b> 50+ players every month <b>✦</b></span></div></div>
 
@@ -370,7 +399,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;
 </main>
 
 <footer><div class="wrap"><div><b style="color:#fff;font:400 20px Anton;letter-spacing:.04em">G.O.A.T TENNIS ACADEMY</b><br>Serve, Rally, Conquer. © 2026 GOAT Tennis Academy, Gurugram.</div>
-<div><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="https://www.facebook.com/goattennisacademy" target="_blank" rel="noopener">Facebook</a></div></div></footer>
+<div><a href="/players/">Player login</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="https://www.facebook.com/goattennisacademy" target="_blank" rel="noopener">Facebook</a></div></div></footer>
 <a id="waFab" href="https://wa.me/917851861554?text=Hi%20GOAT%20Tennis%20Academy!%20I%27d%20like%20to%20know%20about%20batches." target="_blank" rel="noopener" aria-label="WhatsApp GOAT Tennis Academy"><img class="goat" src="/mascot-160.webp" srcset="/mascot-160.webp 160w, /mascot-640.webp 640w, /mascot-1000.webp 1000w" sizes="48px" width="1046" height="1160" alt="" loading="lazy">WhatsApp us</a>
 <div class="cursorball" id="cb" aria-hidden="true"></div>
 
@@ -461,6 +490,50 @@ R.render(S,C)})(last)}
 (()=>{const f=document.querySelector('.fig'),gp=document.getElementById('gp');if(!f||!gp)return;let tick=0;
 const up=()=>{tick=0;const r=f.getBoundingClientRect(),vh=innerHeight;let p=(vh-r.top)/(vh*.75+r.height*.35);p=Math.max(0,Math.min(1,p));p=1-Math.pow(1-p,2.2);f.style.setProperty('--p',p.toFixed(3))};
 addEventListener('scroll',()=>{if(!tick){tick=1;requestAnimationFrame(up)}},{passive:true});addEventListener('resize',up);up()})();
+</script>
+<script>
+/* assessment: ten balls land on a 3D court, then bars rise from the areas they hit */
+(()=>{const cv=document.getElementById('asmcv'),$i=i=>document.getElementById(i);if(!cv)return;
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches,W=8.23,D=11.885,SV=6.4,w=W/4,X=x=>x-W/2,Z=y=>-(D-y);
+/* landing spots: x from the left line, y from the far baseline, seen by the hitter */
+const SETS=[{n:'Forehand crosscourt',t:'A',from:2.6,p:[[1.1,1.6],[1.6,3.1],[.7,2.4],[3,2],[1.3,4.2],[-.7,2.8],[1.8,1.1],[3.4,3.6],[.9,3.6],[2.2,-.8]]},{n:'Backhand crosscourt',t:'D',from:-2.6,p:[[7.2,1.8],[6.7,3.3],[5.2,2.2],[7.6,2.9],[7,4.3],[5.7,3.9],[9,2.4],[7.4,1.1],[3.4,2.9],[6.6,2.2]]},{n:'Forehand down the line',t:'D',from:2.6,p:[[7.3,1.4],[6.6,2.7],[7.7,3.4],[8.9,1.9],[7,4],[5.4,1.8],[7.5,2.3],[4.9,-.7],[6.9,1.2],[7.2,3]]}];
+const zone=([x,y])=>y<0||x<0||x>W?'Out':'ABCD'[Math.min(3,Math.floor(x/w))];
+let set=0,k=0;const board=n=>{const s=SETS[set],c={A:0,B:0,C:0,D:0,Out:0};s.p.slice(0,n).forEach(p=>c[zone(p)]++);$i('asmS').textContent=s.n;$i('asmC').textContent=n<10?`Ball ${n} of 10`:'10 balls done';$i('asmN').textContent=n-c.Out;$i('asmO').textContent=`of ${n} in`;[...$i('asmZ').children].forEach((r,i)=>{const z='ABCD'[i]||'Out',v=c[z]*10;r.className='zr'+(z===s.t?' t':z==='Out'?' m':'');r.children[0].innerHTML=z+(z===s.t?' <small>target</small>':'');r.children[1].firstChild.style.width=v+'%';r.children[2].textContent=v+'%'});return c};
+$i('asmZ').innerHTML='<div class="zr"><span></span><i><em></em></i><b></b></div>'.repeat(5);board(10);
+if(!RM)document.querySelectorAll('.c3').forEach(c=>c.classList.add('fl'));
+const none=()=>{cv.closest('.view').remove();document.querySelector('.stage').style.gridTemplateColumns='1fr'};if(!window.THREE)return none();
+let R;try{R=new THREE.WebGLRenderer({canvas:cv,antialias:true,alpha:true})}catch(e){return none()}
+R.setPixelRatio(Math.min(1.75,devicePixelRatio));const S=new THREE.Scene(),C=new THREE.PerspectiveCamera(38,1,.1,120);
+S.add(new THREE.HemisphereLight(0xffffff,0x0b3b37,.95));const sun=new THREE.DirectionalLight(0xfff2d6,.9);sun.position.set(5,12,4);S.add(sun);
+const flat=(x,z,a,b,col,op,y=0)=>{const m=new THREE.Mesh(new THREE.PlaneGeometry(a,b),new THREE.MeshBasicMaterial({color:col,transparent:op<1,opacity:op,depthWrite:op===1}));m.rotation.x=-Math.PI/2;m.position.set(x,y,z);S.add(m);return m},ln=(x1,z1,x2,z2,t=.07,col=0xffffff,op=1)=>flat((x1+x2)/2,(z1+z2)/2,Math.abs(x2-x1)||t,Math.abs(z2-z1)||t,col,op,.02);
+flat(0,0,W,2*D,0x14716a,1);const h=W/2;[[-h,-D,h,-D],[-h,D,h,D],[-h,-D,-h,D],[h,-D,h,D],[-h,-SV,h,-SV],[-h,SV,h,SV],[0,-SV,0,SV]].forEach(a=>ln(...a));[1,2,3].forEach(i=>ln(X(i*w),-D,X(i*w),-SV,.04,0xffffff,.45));
+const zp=[0,1,2,3].map(i=>flat(X((i+.5)*w),-(D+SV)/2,w,D-SV,0xd4a73c,.02,.012));
+const txt=(s,col='#fff')=>{const c=document.createElement('canvas');c.width=256;c.height=128;const g=c.getContext('2d');g.font='400 96px Anton,Impact,sans-serif';g.textAlign='center';g.textBaseline='middle';g.fillStyle=col;g.fillText(s,128,68);const t=new THREE.CanvasTexture(c);t.minFilter=THREE.LinearFilter;return t};
+const letters=[0,1,2,3].map(i=>{const m=flat(X((i+.5)*w),-SV-.95,2.2,1.1,0xffffff,.99,.03);return m});const dress=()=>letters.forEach((m,i)=>{m.material.map=txt('ABCD'[i]);m.material.needsUpdate=true});dress();document.fonts&&document.fonts.load('400 96px Anton').then(dress).catch(()=>{});
+const net=new THREE.Mesh(new THREE.PlaneGeometry(W+1.8,1,48,6),new THREE.MeshBasicMaterial({color:0xffffff,wireframe:true,transparent:true,opacity:.28}));net.position.y=.5;S.add(net);const tape=new THREE.Mesh(new THREE.BoxGeometry(W+1.8,.08,.05),new THREE.MeshBasicMaterial({color:0xffffff}));tape.position.y=1;S.add(tape);
+const ball=new THREE.Mesh(new THREE.SphereGeometry(.2,24,18),new THREE.MeshStandardMaterial({color:0xD6E645,roughness:.7,emissive:0x5a6110}));S.add(ball);const sh=new THREE.Mesh(new THREE.CircleGeometry(.22,24),new THREE.MeshBasicMaterial({color:0,transparent:true,opacity:.35}));sh.rotation.x=-Math.PI/2;sh.position.y=.04;S.add(sh);
+const TN=26,tail=[...Array(TN)].map((_,i)=>{const m=new THREE.Mesh(new THREE.SphereGeometry(.13*(1-i/TN)+.02,8,6),new THREE.MeshBasicMaterial({color:0xD4A73C,transparent:true,opacity:.6*(1-i/TN)}));m.visible=false;S.add(m);return m});
+const dot=[...Array(10)].map(()=>{const g=new THREE.Group(),a=new THREE.Mesh(new THREE.CircleGeometry(.24,28),new THREE.MeshBasicMaterial({color:0xD6E645})),r=new THREE.Mesh(new THREE.RingGeometry(.26,.32,32),new THREE.MeshBasicMaterial({color:0xffffff,transparent:true}));g.add(a,r);g.rotation.x=-Math.PI/2;g.position.y=.05;g.visible=false;g.a=a;g.r=r;g.age=9;S.add(g);return g});
+const bar=[0,1,2,3].map(i=>{const m=new THREE.Mesh(new THREE.BoxGeometry(w*.62,1,w*.62),new THREE.MeshStandardMaterial({color:0x2A9D8F,roughness:.45,transparent:true,opacity:.94}));m.position.set(X((i+.5)*w),0,-9.6);m.visible=false;S.add(m);const s=new THREE.Sprite(new THREE.SpriteMaterial({transparent:true,depthTest:false}));s.scale.set(2.3,1.15,1);s.visible=false;S.add(s);return{m,s,v:0}});
+const put=(i,age)=>{const p=SETS[set].p[i],g=dot[i],out=zone(p)==='Out';g.position.x=X(p[0]);g.position.z=Z(p[1]);g.a.material.color.set(out?0xF2A092:0xD6E645);g.visible=true;g.age=age};
+const rise=(c,q)=>bar.forEach((b,i)=>{const z='ABCD'[i],v=c[z],H=Math.max(.02,v*.42*q);b.m.visible=b.s.visible=q>0&&v>0;b.m.scale.y=H;b.m.position.y=H/2;b.m.material.color.set(z===SETS[set].t?0xD4A73C:0x2A9D8F);if(b.v!==set*100+v){b.v=set*100+v;b.s.material.map=txt(v*10+'%');b.s.material.needsUpdate=true}b.s.position.set(b.m.position.x,H+.75,-9.6)});
+const heat=c=>zp.forEach((m,i)=>m.material.opacity=.03+c['ABCD'[i]]*.07);
+let ph='fly',t=0,c=null,a=0,mx=0,tm=0;const size=()=>{const r=cv.parentNode.getBoundingClientRect();R.setSize(r.width,r.height,false);C.aspect=r.width/r.height;C.fov=C.aspect<1.1?46:38;C.updateProjectionMatrix()};size();new ResizeObserver(size).observe(cv.parentNode);
+cv.parentNode.addEventListener('pointermove',e=>{const r=cv.getBoundingClientRect();mx=(e.clientX-r.left)/r.width-.5});
+const cam=(dt,bars)=>{a+=dt;const x=Math.sin(a*.22)*3.2+mx*4,y=bars?6.8:8.6,z=bars?5.2:6.8;C.position.x+=(x-C.position.x)*.03;C.position.y+=(y-C.position.y)*.03;C.position.z+=(z-C.position.z)*.03;C.lookAt(0,bars?1.5:.2,-6.2)};
+C.position.set(0,8.6,6.8);const P=new THREE.Vector3();
+const at=q=>{const s=SETS[set],p=s.p[k];P.set(s.from+(X(p[0])-s.from)*q,0,D-.4+(Z(p[1])-(D-.4))*q);P.y=1*(1-q)+4*2.5*q*(1-q)+.2};
+const clear=()=>{dot.forEach(g=>g.visible=false);rise({A:0,B:0,C:0,D:0},0);heat({A:0,B:0,C:0,D:0});tail.forEach(m=>m.visible=false)};
+const still=()=>{SETS[set].p.forEach((_,i)=>put(i,9));c=board(10);heat(c);rise(c,1);ball.visible=sh.visible=false;C.position.set(1.6,6.8,5.2);C.lookAt(0,1.5,-6.2);R.render(S,C)};
+if(RM){$i('asmP').remove();still();new ResizeObserver(()=>R.render(S,C)).observe(cv.parentNode);document.fonts&&document.fonts.ready.then(()=>{bar.forEach(b=>b.v=-1);still()});return}
+clear();board(0);let run=true,vis=false,last=0,raf=0;const step=now=>{raf=0;if(!run||!vis)return;const dt=Math.min(.05,(now-last)/1000);last=now;t+=dt;
+if(ph==='fly'){const q=Math.min(1,t/.62);at(q);ball.visible=sh.visible=true;for(let i=TN-1;i>0;i--){tail[i].position.copy(tail[i-1].position);tail[i].visible=tail[i-1].visible}tail[0].position.copy(ball.position);tail[0].visible=true;ball.position.copy(P);sh.position.x=P.x;sh.position.z=P.z;if(q===1){put(k,0);k++;c=board(k);heat(c);t=0;ph=k<10?'gap':'wait'}}
+else if(ph==='gap'){ball.position.y=.2+Math.abs(Math.sin(t*9))*.7*(1-t/.35);if(t>.3){t=0;ph='fly';at(0);ball.position.copy(P);tail.forEach(m=>{m.visible=false})}}
+else if(ph==='wait'){ball.visible=sh.visible=false;tail.forEach(m=>m.visible=false);if(t>.5){t=0;ph='bars'}}
+else if(ph==='bars'){const q=Math.min(1,t/1.1);rise(c,1-Math.pow(1-q,3));if(t>5.2){t=0;k=0;set=(set+1)%SETS.length;clear();board(0);ph='fly'}}
+dot.forEach(g=>{if(g.visible&&g.age<1){g.age+=dt;g.r.scale.setScalar(1+g.age*3);g.r.material.opacity=Math.max(0,1-g.age)}else g.r.material.opacity=0});cam(dt,ph==='bars');R.render(S,C);raf=requestAnimationFrame(step)};
+const go=()=>{if(run&&vis&&!raf){last=performance.now();raf=requestAnimationFrame(step)}};new IntersectionObserver(e=>{vis=e[0].isIntersecting;go()},{threshold:.05}).observe(cv);
+$i('asmP').onclick=e=>{run=!run;e.target.textContent=run?'Pause':'Play';document.querySelectorAll('.c3').forEach(x=>x.classList.toggle('fl',run));go()}})();
 </script>
 </body>
 </html>
