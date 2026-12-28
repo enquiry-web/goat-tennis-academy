@@ -1,5 +1,6 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>User login | GOAT Tennis Academy</title><link rel="icon" href="/icons/favicon-32.png"><meta name="robots" content="noindex"><meta name="theme-color" content="#0F5C57">
+<html lang="en"><head><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https://virpwcifoumaeorpshtm.supabase.co wss://virpwcifoumaeorpshtm.supabase.co; object-src 'none'; base-uri 'self'; form-action 'self'"><meta name="viewport" content="width=device-width,initial-scale=1"><title>User login | GOAT Tennis Academy</title><link rel="icon" href="/icons/favicon-32.png"><meta name="robots" content="noindex"><meta name="theme-color" content="#0F5C57">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap">
 <style>
 :root{--teal:#0F5C57;--teal2:#2A9D8F;--deep:#082F2C;--gold:#D4A73C;--ink:#0B0D0D;--white:#F7F7F2;--mute:#55635F;--ball:#D6E645;--line:#D3DAD6;--bad:#A8392B}
@@ -87,7 +88,7 @@ let S={role:null,view:'home',tab:'overview',pid:null,kind:'fore',draft:{},q:''},
 const toast=t=>{$('#toast').textContent=t;clearTimeout(toast.t);toast.t=setTimeout(()=>$('#toast').textContent='',4200)};
 /* data */
 let sb=null;const TB=['students','family','assessments','results','plans','bills','notices'],ck=x=>{if(x.error)throw Error(x.error.message);return x.data};
-const live={async init(){if(!SB.url)return false;const m=await import('https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm');sb=m.createClient(SB.url,SB.key);return true},async fn(body){const{data,error}=await sb.functions.invoke('accounts',{body});if(error){let m='Something went wrong. Please try again.';try{m=(await error.context.json()).error||m}catch{}throw Error(m)}return data},async reset(id){return(await live.fn({action:'reset',id})).password},
+const live={async init(){if(!SB.url)return false;const m=await import('/players/supabase.js');sb=m.createClient(SB.url,SB.key);return true},async fn(body){const{data,error}=await sb.functions.invoke('accounts',{body});if(error){let m='Something went wrong. Please try again.';try{m=(await error.context.json()).error||m}catch{}throw Error(m)}return data},async reset(id){return(await live.fn({action:'reset',id})).password},
 async me(){const u=(await sb.auth.getUser()).data.user;return u?ck(await sb.from('profiles').select('*').eq('id',u.id).single()):null},
 async join(d){await live.fn({action:'join',login:d.login,password:d.password,name:d.name,role:d.role,child:d.child,email:d.email});return live.login(d.login,d.password)},
 async waiting(){return ck(await sb.rpc('waiting_families'))},async approve(p,s){return ck(await sb.rpc('approve_family',{p,s}))},async setup(d){await live.fn({action:'setup',...d});return live.login(d.login,d.password)},
