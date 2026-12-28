@@ -7,7 +7,7 @@
 <meta name="description" content="Tennis coaching for kids, teens and adults at GOAT Tennis Academy, Sector 65, Gurugram. Programs from beginner to AITA &amp; ITF level. Book a free trial on WhatsApp.">
 <link rel="canonical" href="https://www.goattennisacademy.com/">
 <meta name="robots" content="index,follow,max-image-preview:large">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com https://*.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; frame-src https://*.googletagmanager.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://*.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; frame-src https://*.googletagmanager.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="theme-color" content="#0F5C57">
 <meta property="og:type" content="website"><meta property="og:site_name" content="GOAT Tennis Academy"><meta property="og:locale" content="en_IN">
@@ -301,6 +301,10 @@ footer{background:var(--deep);color:rgba(255,255,255,.78);font-size:15px;positio
 @media(prefers-reduced-motion:reduce){.fx:hover .fxp{transform:none}}
 @media(max-width:1100px){.fxs{grid-template-columns:repeat(2,minmax(0,1fr));gap:38px 22px}}
 @media(max-width:620px){.fxs{grid-template-columns:1fr}.fxp{min-height:0;gap:16px}}
+.prog .lvl,.prog a[data-pick]{color:#FFE59A}
+.coach .kick,.kick[style*="gold"]{color:#FFE59A!important}
+#approach i,#visit b{color:#FFE59A}
+#faq .kick{color:#0F5C57}
 </style>
 <link rel="stylesheet" href="/brand.css">
 </head>
@@ -376,7 +380,7 @@ footer{background:var(--deep);color:rgba(255,255,255,.78);font-size:15px;positio
 
 <section class="path" id="pathway"><div class="pin"><div class="stick">
 <div class="head"><p class="kick" style="color:var(--gold)">The GOAT pathway</p><h2>First serve<br>to <span class="g">first draw.</span></h2></div>
-<div class="track" id="track">
+<div class="track" id="track" tabindex="0">
 <div class="stop"><div class="n">01</div><h3>First serve</h3><p>Grip, swing, contact. Get the ball over the net and fall in love with the game.</p></div>
 <div class="stop"><div class="n">02</div><h3>Rally 20</h3><p>Consistency drills until 20-shot rallies feel easy. Footwork becomes automatic.</p></div>
 <div class="stop"><div class="n">03</div><h3>Match play</h3><p>Scoring, serving under pressure, playing points. Weekly match sets with the squad.</p></div>
@@ -493,7 +497,7 @@ footer{background:var(--deep);color:rgba(255,255,255,.78);font-size:15px;positio
 <div class="sline" id="sline" aria-hidden="true"><i></i><b></b></div>
 <div class="cursorball" id="cb" aria-hidden="true"></div>
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="/lib/three-r128.min.js"></script>
 <script>
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
